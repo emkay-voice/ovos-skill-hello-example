@@ -15,7 +15,7 @@ in VS Code, which gives it your names.
 
 | | What you need | How |
 |---|---|---|
-| **In the browser** | nothing | Open [vscode.dev](https://vscode.dev), add the *Emkay Dev* extension, open an empty folder and run **Emkay: New skill** ([the guide](https://dev.emkay.ai)). |
+| **In the browser** | nothing | Open [vscode.dev](https://vscode.dev), add the *Emkay Code* extension, open an empty folder and run **Emkay: New skill** ([the guide](https://dev.emkay.ai)). |
 | **GitHub Codespaces** | a GitHub account | **Use this template** → *Create a new repository*, then **Code → Codespaces → Create codespace**. You get VS Code with a text-only OpenVoiceOS and [ovos-tui-client](https://github.com/andlo/ovos-tui-client) running. |
 | **On your PC** | VS Code and Docker | Make your repository from the template, clone it and *Reopen in Container* – the same workshop as Codespaces. |
 
@@ -44,7 +44,7 @@ pyproject.toml             the package: name, dependencies, the skill id
 
 ## Try it
 
-- **Emkay Dev (VS Code):** *Emkay: Run the skill in Emkay* (Ctrl+Alt+E) opens
+- **Emkay Code (VS Code):** *Emkay: Run the skill in Emkay* (Ctrl+Alt+E) opens
   Emkay next to your code and loads the skill; type under Emkay to talk to
   it. Every save loads it again. *Emkay: Test the skill* sends the golden
   utterances and shows ✓ / ✗ in the Testing view.
