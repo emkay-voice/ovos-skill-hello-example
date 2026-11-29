@@ -53,6 +53,10 @@ pyproject.toml             the package: name, dependencies, the skill id
   utterances against a full OpenVoiceOS. After changing the skill:
   `bash .devcontainer/ovos.sh restart`.
 - **pytest:** `pytest -q` – no OpenVoiceOS needed.
+- **The debugger (Codespaces, Dev Container):** set a breakpoint in the
+  skill, *Run and Debug* (F5) → **Debug the skill in OpenVoiceOS**, and say
+  a sentence in `ovos-tui`: it stops at the breakpoint. **Debug the tests**
+  does the same for pytest.
 
 The golden utterances are judged by
 [ovos-routing-judge](https://pypi.org/project/ovos-routing-judge/) in
