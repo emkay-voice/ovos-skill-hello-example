@@ -1,4 +1,4 @@
-# Your first OpenVoiceOS skill
+# <img src='icon.png' card_color='#22a7f0' width='50' height='50' style='vertical-align:bottom'/> Your first OpenVoiceOS skill
 
 A skill teaches a voice assistant something new. This one is the smallest
 there is: say **"hello from my skill"** and it answers. Make it yours, change
@@ -97,3 +97,7 @@ day or two.
 Anyone can also `pip install` it on their OpenVoiceOS, or install it straight
 from GitHub in Emkay. More on writing skills:
 [the OpenVoiceOS technical manual](https://openvoiceos.github.io/ovos-technical-manual/).
+
+## License
+
+Apache-2.0

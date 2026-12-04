@@ -14,5 +14,6 @@
   "tags": [
     "hello",
     "emkay"
-  ]
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-hello-example/main/icon.png"
 }
