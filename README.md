@@ -66,6 +66,14 @@ checks too.
 
 ## Show it
 
+**[▶ Try it in Emkay](https://app.emkay.ai/?setup=https://raw.githubusercontent.com/emkay-voice/ovos-skill-hello-example/main/.emkay/profile.json)**
+– the link opens Emkay with this skill straight from this repository. What
+that Emkay is – the skill from GitHub, a language, an age for the teachers,
+a pinned version – is in [`.emkay/profile.json`](.emkay/profile.json); Emkay
+Code starts its Emkay with the same file (*Emkay: Start with a profile…*).
+Emkay asks before it starts one from a link, and says that the skill comes
+from GitHub and isn't tested by the store.
+
 To show your skill in [See my skill](https://dev.emkay.ai/#gallery) on
 dev.emkay.ai – ready or not – add the topic `emkay-skill` to your repository
 (the ⚙ next to *About* on its page). Others can then try it in their Emkay,

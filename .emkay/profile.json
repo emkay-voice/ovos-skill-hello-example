@@ -1,0 +1,10 @@
+{
+ "id": "try-ovos-skill-hello-example",
+ "name": "Try ovos-skill-hello-example",
+ "description": "Emkay with this skill, straight from its GitHub repository.",
+ "skills": {
+  "add": [
+   "github:emkay-voice/ovos-skill-hello-example@main"
+  ]
+ }
+}
