@@ -42,6 +42,24 @@ tests/test_skill.py        quick checks (pytest)
 pyproject.toml             the package: name, dependencies, the skill id
 ```
 
+## The face and the screen
+
+The skill shows its answer on Emkay's screen and puts a happy face on for a
+moment – two short bits in `__init__.py` to make your own:
+
+- **The face:** `ovos.face.expression` with a name – `happy`, `sad`,
+  `surprised`, `laughing`, `proud`, `wink`, `singing`, `thinking`, `sleepy`,
+  `look-up` … – and how many seconds. Several in a row:
+  `{"steps": [{"name": "look-up", "seconds": 0.5}, {"name": "wink"}]}`.
+- **A page:** `self.gui["page"]` is a small tree of blocks in JSON –
+  `heading`, `text`, `big`, `image`, `list`, `button`, `row` – shown with
+  `self.gui.show_page("SYSTEM_page")`. It is data, not code
+  ([ovos-page/1](https://github.com/emkay-voice/ovos-gui-web/blob/main/docs/PAGES.md)).
+  A screen that doesn't know pages shows the title and the text.
+
+In VS Code, type `emkay-face` or `emkay-page` for the blocks from
+[Emkay Blocks](https://blocks.emkay.ai) as code.
+
 ## Try it
 
 - **Emkay Code (VS Code):** *Emkay: Run the skill in Emkay* (Ctrl+Alt+E) opens
