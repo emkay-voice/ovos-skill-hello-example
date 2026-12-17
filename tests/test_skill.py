@@ -35,11 +35,15 @@ def test_golden_utterances_are_for_this_skill():
 
 def test_the_skill_answers():
     bus = FakeBus()
-    spoken = []
-    bus.on("speak", lambda m: spoken.append(Message.deserialize(m) if isinstance(m, str) else m))
+    spoken, faces = [], []
+    as_message = lambda m: Message.deserialize(m) if isinstance(m, str) else m
+    bus.on("speak", lambda m: spoken.append(as_message(m)))
+    bus.on("ovos.face.expression", lambda m: faces.append(as_message(m)))
     skill = pkg.HelloSkill(bus=bus, skill_id=SKILL_ID)
     try:
         skill.handle_hello(Message("hello", {"lang": "en-US"}))
         assert spoken and spoken[-1].data["utterance"]
+        assert faces and faces[-1].data["name"] == "happy"
+        assert skill.gui["page"]["format"] == "ovos-page/1"
     finally:
         skill.shutdown()
