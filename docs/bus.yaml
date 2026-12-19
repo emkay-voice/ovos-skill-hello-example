@@ -1,0 +1,10 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  ovos.face.expression:
+    when: someone said one of the sentences in hello.intent
+    data:
+      name: "the expression, here happy"
+      seconds: "how long"
+listens: {}
